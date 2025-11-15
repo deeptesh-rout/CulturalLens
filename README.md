@@ -1,5 +1,10 @@
 # CulturalLens
 
+
+https://github.com/user-attachments/assets/3198e923-0fec-4e7a-851e-88f77a7747f6
+
+
+
 CulturalLens is a Compose Multiplatform experience that turns any photo into a concise cultural narrative. Built as an entry for the **Kotlin Multiplatform Mobile Contest**, it demonstrates how a single Kotlin codebase can blend AI inference, polished design, and multiplatform reach. Snap or pick an image and Gemini 2.5 Pro explains what you’re looking at—covering symbolism, region, era, and materials—in under 180 friendly words. The same Kotlin codebase powers rich Material 3 UI on Android and Swift-friendly screens on iOS.
 
 ## Why CulturalLens?
