@@ -41,7 +41,7 @@ iosApp/                   # SwiftUI host app & Xcode project
 
 ### Clone
 ```bash
-git clone https://github.com/<your-account>/CulturalLens.git
+git clone https://github.com/qamarelsafadi/CulturalLens.git
 cd CulturalLens
 ```
 
