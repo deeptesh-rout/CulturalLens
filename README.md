@@ -51,8 +51,6 @@ cd CulturalLens
 | Android | `composeApp/src/androidMain/kotlin/com/qamar/culturallens/ai/GeminiKeyProvider.android.kt` | Replace the placeholder `storedApiKey` string. Prefer loading from encrypted storage before shipping. |
 | iOS     | `iosApp/iosApp/Info.plist` | Add `GEMINI_API_KEY` to the Info.plist. The iOS `GeminiKeyProvider` reads it at runtime. |
 
-Never commit real keys. Use `.gitignore`/`xcconfig` for production secrets.
-
 ## Running the App
 ### Android
 ```bash
