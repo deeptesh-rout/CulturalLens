@@ -1,4 +1,4 @@
-package com.qamar.culturallens.presentation
+package com.qamar.culturallens.presentation.screens
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement

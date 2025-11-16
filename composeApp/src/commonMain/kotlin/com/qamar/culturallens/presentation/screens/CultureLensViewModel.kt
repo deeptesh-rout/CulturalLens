@@ -1,4 +1,4 @@
-package com.qamar.culturallens.presentation
+package com.qamar.culturallens.presentation.screens
 
 import com.qamar.culturallens.domain.model.AiState
 import com.qamar.culturallens.domain.model.AiState.Error
