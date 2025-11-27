@@ -5,7 +5,7 @@ https://github.com/user-attachments/assets/3198e923-0fec-4e7a-851e-88f77a7747f6
 
 
 
-CulturalLens is a Compose Multiplatform experience that turns any photo into a concise cultural narrative. Built as an entry for the **Kotlin Multiplatform Mobile Contest**, it demonstrates how a single Kotlin codebase can blend AI inference, polished design, and multiplatform reach. Snap or pick an image and Gemini 2.5 Pro explains what you’re looking at—covering symbolism, region, era, and materials—in under 180 friendly words. The same Kotlin codebase powers rich Material 3 UI on Android and Swift-friendly screens on iOS.
+CulturalLens is a Compose Multiplatform experience that turns any photo into a concise cultural narrative, it demonstrates how a single Kotlin codebase can blend AI inference, polished design, and multiplatform reach. Snap or pick an image and Gemini 2.5 Pro explains what you’re looking at—covering symbolism, region, era, and materials—in under 180 friendly words. The same Kotlin codebase powers rich Material 3 UI on Android and Swift-friendly screens on iOS.
 
 ## Why CulturalLens?
 Traditional travel guides give historical facts, but they rarely connect what’s in front of you to the stories that shaped it. CulturalLens acts like a pocket historian: take a quick photo of a monument, textile, or street mural and instantly understand why it matters. The core idea is to shorten the gap between curiosity and context so travelers, museum-goers, and students can immerse themselves in local culture without flipping through books or tour apps. Over time, the plan is to layer in community-contributed insights, localized recommendations, and offline packs so CulturalLens becomes a living archive of material culture wherever you wander.
